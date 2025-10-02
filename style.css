@@ -1,0 +1,176 @@
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #d4e6f7, #b0c9f2); /* soft blue gradient */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+  }
+
+  .diet-form-container {
+    width: 100%;
+    max-width: 700px;
+    margin: 24px 0;
+    background: rgba(33, 81, 162, 0.85); /* darker blue transparent */
+    border-radius: 12px;
+    box-shadow: 0 6px 24px rgba(30,60,100,0.3);
+    padding: 36px 28px;
+    color: white;
+  }
+
+  .diet-form-container h2 {
+    margin: 0 0 18px 0;
+    color: white;
+    text-align: center;
+    font-weight: 700;
+    font-size: 2rem;
+    width: 100%;
+  }
+
+  form.diet-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 30px;
+    width: 100%;
+  }
+
+  .diet-form-group {
+    display: flex;
+    flex-direction: column;
+    width: calc(50% - 15px);
+  }
+
+  .diet-form-group.full-width {
+    width: 100%;
+  }
+
+  .diet-form-group label {
+    margin-bottom: 4px;
+    font-weight: 600;
+    color: #c3d9ff;
+  }
+
+  .diet-form-group input,
+  .diet-form-group select,
+  .diet-form-group textarea {
+    padding: 10px 12px;
+    border: 1px solid #84a7ff;
+    border-radius: 5px;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    transition: border-color .2s, background 0.3s, color 0.3s;
+    min-width: 0;
+  }
+
+  .diet-form-group input::placeholder,
+  .diet-form-group textarea::placeholder {
+    color: #b4c9ff;
+  }
+
+  .diet-form-group input:focus,
+  .diet-form-group select:focus,
+  .diet-form-group textarea:focus {
+    border-color: #a1bfff;
+    outline: none;
+    background: rgba(255, 255, 255, 0.35);
+    color: #000;
+  }
+
+  .diet-form-group textarea {
+    min-height: 60px;
+    resize: vertical;
+  }
+
+  .diet-form button {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #28a745, #71d88c); /* green gradient */
+    color: white;
+    font-size: 1.15rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s;
+  }
+
+  .diet-form button:hover {
+    background: linear-gradient(90deg, #218838, #5cc267);
+  }
+
+  /* Responsive form layout */
+  @media (max-width: 700px) {
+    .diet-form-group {
+      width: 100% !important;
+    }
+  }
+
+  /* Daily Activity Table styles inside the form */
+  .day-plan-table-container {
+    width: 100%;
+    background: rgba(255,255,255,0.09);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(60,72,114,0.07);
+    padding: 15px 12px 12px 12px;
+    margin: 20px 0 8px 0;
+  }
+
+  .day-plan-table-container h3 {
+    margin: 0 0 10px 0;
+    text-align: center;
+    color: #c9d6ff;
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+
+  table.day-plan-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #222;
+    background: transparent;
+  }
+
+  table.day-plan-table th,
+  table.day-plan-table td {
+    border: 1px solid #e2e6ef;
+    padding: 8px 7px;
+    text-align: center;
+    background: rgba(255,255,255,0.79);
+  }
+
+  table.day-plan-table th {
+    background-color: #364578;
+    color: white;
+    font-weight: 600;
+  }
+
+  table.day-plan-table input {
+    width: 98%;
+    border: none;
+    background: transparent;
+    color: #364578;
+    font-size: 0.97rem;
+    padding: 3px;
+    outline: none;
+  }
+
+  table.day-plan-table input::placeholder {
+    color: #a2afc8;
+    font-size: 0.97rem;
+  }
+
+  @media (max-width: 480px) {
+    table.day-plan-table th,
+    table.day-plan-table td {
+      padding: 6px 2px;
+      font-size: 0.95rem;
+    }
+    .diet-form-container {
+      padding: 12px 2vw;
+    }
+  }
